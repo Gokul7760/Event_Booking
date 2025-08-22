@@ -1,5 +1,12 @@
 # Event Harmony - Event Services Booking Platform
 
+## Setup Instructions
+### Follow the steps to run locally.
+
+- Step1: `git clone https://github.com/Gokul7760/Event_Booking/`
+- Step2: `npm install`
+- Step3: `npm run dev`
+
 A modern, responsive web application for browsing and booking event services including DJs, photographers, caterers, venues, and decorators.
 
 ## 🚀 Features
